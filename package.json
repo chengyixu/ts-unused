@@ -1,0 +1,45 @@
+{
+  "name": "ts-unused",
+  "version": "1.0.0",
+  "description": "Find unused exports in TypeScript projects using the TypeScript Compiler API",
+  "main": "dist/index.js",
+  "bin": {
+    "ts-unused": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "typescript",
+    "unused",
+    "exports",
+    "dead-code",
+    "lint",
+    "cli",
+    "ast",
+    "refactor",
+    "cleanup"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/ts-unused.git"
+  },
+  "dependencies": {
+    "typescript": "^5.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
